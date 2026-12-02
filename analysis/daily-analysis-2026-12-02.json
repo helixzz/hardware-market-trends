@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T09:03:00+08:00",
+  "coverage": {
+    "DDR5-6400": {"filled": 3, "total": 3},
+    "DDR5-5600": {"filled": 3, "total": 3},
+    "PCIe4 TLC": {"filled": 4, "total": 4},
+    "PCIe5 TLC": {"filled": 4, "total": 4},
+    "PCIe4 QLC": {"filled": 4, "total": 4}
+  },
+  "newSourcesTried": ["Exxact", "Tech-America", "Wiredzone", "Zones", "Connection", "ShopBLT", "Saitech", "CDW 16GB 搜索页"],
+  "newSourcesWithUsefulData": [],
+  "keyChangesVsYesterday": [
+    "主值全列 carry 连续第七十七日，CDW 15 SKU 无价格变化",
+    "KOSPI 周一收盘 5,285（+1.21%）站上两周新高；韩股开盘续强 Samsung +4.17% / SKH +5.56%",
+    "DiscTech all-list JSON-LD 回落 parser_gap（昨日恢复 24 条企业级条目，今日回落 0 块）",
+    "DiscTech 7.68TB 容量页 parser_gap 连续第四日",
+    "7450 PRO 7.68TB CDW 跳涨价 $10,566.99 连续第七日维持（outlier_only）",
+    "128GB DDR5-5600 公开价 $7,777.99 连续第五日可见"
+  ],
+  "trendJudgement": {
+    "DDR5-6400": "flat_or_mixed",
+    "DDR5-5600": "flat_or_mixed",
+    "PCIe4 TLC": "flat_or_mixed",
+    "PCIe5 TLC": "flat_or_mixed",
+    "PCIe4 QLC": "flat_or_mixed"
+  },
+  "procurementView": {
+    "DDR5-6400": {
+      "recommendation": "buy_now",
+      "reason": "32GB Backorder 挂价第二十七日；96GB 6400 4-6+ Weeks 供给仍紧；主值零回调；TrendForce 4Q26 合约 +10-15% 背景确认"
+    },
+    "DDR5-5600": {
+      "recommendation": "buy_now",
+      "reason": "64GB Backorder；96GB 5600 无价；128GB 5600 公开价连续第五日可见，供给紧张信号延续"
+    },
+    "PCIe4 TLC": {
+      "recommendation": "buy_now",
+      "reason": "7450 跳涨已被 DiscTech $3,985 跨源确认为单源 display 扰动（昨日确认）；其余 3 列零回调"
+    },
+    "PCIe5 TLC": {
+      "recommendation": "buy_now",
+      "reason": "30.72TB 二次跳涨 +9.97% 第二十六日站稳；7.68TB 容量页 parser_gap 连续第四日待恢复"
+    },
+    "PCIe4 QLC": {
+      "recommendation": "split_buy",
+      "reason": "15.36TB +10.84%、61.44TB +28.66% 跳涨连续第四十二日确认，供给风险上升；30.72TB 平盘待确认"
+    }
+  },
+  "gaps": [
+    {
+      "category": "DDR5-5600",
+      "spec": "96GB",
+      "reasonCode": "no_public_sample",
+      "note": "Samsung M321RYGA0PB0-CWM Backordered 无价（Request Pricing）"
+    },
+    {
+      "category": "DDR5-6400",
+      "spec": "96GB",
+      "reasonCode": "outlier_only",
+      "note": "$3,935.99 较锚点 +11%，单源 CDW，4-6+ Weeks，第二十三日需跨源验证"
+    },
+    {
+      "category": "DDR5",
+      "spec": "16GB 6400/5600",
+      "reasonCode": "no_public_sample",
+      "note": "Newegg 403 第五十日塌缩；CDW 搜索页仅价档 token 无逐 SKU 价格"
+    },
+    {
+      "category": "PCIe5 TLC",
+      "spec": "3.84TB",
+      "reasonCode": "out_of_scope",
+      "note": "9550 3.84TB Discontinued 第五十九日"
+    },
+    {
+      "category": "PCIe4 TLC",
+      "spec": "7.68TB (7450)",
+      "reasonCode": "outlier_only",
+      "note": "CDW $10,566.99 第七日为 Advertised Price+Sign-in 高偏差；DiscTech $3,985 昨日跨源确认，今日页面回落"
+    },
+    {
+      "category": "PCIe5 TLC",
+      "spec": "30.72TB",
+      "reasonCode": "stale_repeated_sample",
+      "note": "二次跳涨 $37,135.99 第二十六日站稳但仍单源 CDW，待跨源验证"
+    },
+    {
+      "category": "PCIe5 TLC",
+      "spec": "7.68TB",
+      "reasonCode": "parser_gap",
+      "note": "DiscTech 容量页连续第四日无 JSON-LD，$6,279.99 待二次确认"
+    },
+    {
+      "category": "PCIe4 QLC",
+      "spec": "30.72TB",
+      "reasonCode": "outlier_only",
+      "note": "15.36/61.44TB 跳涨而 30.72TB 平盘，非对称，单源 CDW 待验证"
+    },
+    {
+      "category": "DDR5 RDIMM",
+      "spec": "CoreWaveLabs 企业级逐 SKU",
+      "reasonCode": "parser_gap",
+      "note": "主页恢复但仅营销内容，无企业级逐 SKU 价格映射"
+    },
+    {
+      "category": "DDR5",
+      "spec": "Provantage 搜索",
+      "reasonCode": "parser_gap",
+      "note": "403 连续第二十日阻断"
+    }
+  ]
+}
